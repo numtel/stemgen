@@ -457,7 +457,7 @@ def get_sample_rate():
 
 def strip_accents(text):
     text = unicodedata.normalize("NFKD", text)
-    text = text.encode("ascii", "ignore")
+    text = text.encode("utf-8", "ignore")
     text = text.decode("utf-8")
     return str(text)
 
